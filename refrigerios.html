@@ -1,42 +1,45 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8"/>
-        <title>The Notebook - Reparto</title>
-        <link rel="stylesheet" href="css/estilos.css">
-    </head>
-        <header>
-            <h1><span style="color:rgb(12, 73, 238)">Notebook(El Diario de una Pasión)</span></h1>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="reparto.html">Reparto</a></li>
-                    <li><a href="galeria.html">Galería de Imágenes</a></li>
-                    <li><a href="refrigerios.html">Refrigerios</a></li>
-                </ul>
-            </nav>
-        </header>
-<main>
-    <section class="box">
-        <h2>Menú de Refrigerios</h2>
-        <ul id="lista-refrigerios"></ul>
-        <button id="btn-contar">Contar elementos</button>
-        <p id="resultado-contador"></p>
-    </section>
+<head>
+    <meta charset="UTF-8"/>
+    <title>Notebook - Refrigerios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body> 
+    <header>
+        <h1><span style="color:rgb(12, 73, 238)">Notebook(El Diario de una Pasión)</span></h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reparto.html">Reparto</a></li>
+                <li><a href="galeria.html">Galería de Imágenes</a></li>
+                <li><a href="refrigerios.html">Refrigerios</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <section class="box">
-        <h2>Destacados (Tarjetas seleccionables)</h2>
-        <div class="tarjeta">Elemento 1</div>
-        <div class="tarjeta">Elemento 2</div>
-        <div class="tarjeta">Elemento 3</div>
-        <div class="tarjeta">Elemento 4</div>
-        <p>Seleccionadas: <span id="contador">0</span></p>
-    </section>
+    <main>
+        <section class="box">
+            <h2>Menú de Refrigerios</h2>
+            <p>Selecciona tus combos favoritos de la lista inferior:</p>
+            <p>Combos seleccionados: <span id="contador-seleccion">0</span></p>
+        </section>
 
-    <section class="box">
-        <h2>Listado (Filtro)</h2>
-        <button id="btn-todo">Mostrar todos</button>
-        <button id="btn-pequeños">Solo pequeños</button>
-        <div id="contenedor-items"></div>
-    </section>
-</main>
+        <section class="box">
+            <h2>Destacados (Tarjetas seleccionables)</h2>
+            <div class="tarjeta">Combo 1 <small style="display:block; margin-top:5px; color:#555;">Pochoclos y refresco</small></div>
+            <div class="tarjeta">Combo 2 <small style="display:block; margin-top:5px; color:#555;">Nachos con queso</small></div>
+            <div class="tarjeta">Combo 3 <small style="display:block; margin-top:5px; color:#555;">Hot dog y gaseosa</small></div>
+            <div class="tarjeta">Combo 4 <small style="display:block; margin-top:5px; color:#555;">Chocolate y café</small></div>
+            <p>Seleccionadas: <span id="contador">0</span></p>
+        </section>
+
+        <section class="box">
+            <h2>Listado (Filtro)</h2>
+            <div id="contenedor-items"></div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body> 
+</html>

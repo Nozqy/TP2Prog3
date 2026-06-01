@@ -94,3 +94,9 @@ th {
     background-color: #1a4b8c;
     color: white;
 }
+
+.seleccionada {
+    background-color: #1a4b8c !important; /* El color azul que ya usas */
+    color: white !important;
+    border-color: #0d2a52 !important;
+}
