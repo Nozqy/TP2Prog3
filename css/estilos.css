@@ -1,60 +1,73 @@
-body{
-    background-color: bisque;
-    font-family: Arial, sans-serif;
+:root {
+    --color-principal: #1a4b8c;
+    --fondo-cuerpo: bisque;
+    --blanco: #ffffff;
 }
 
-/*Estilo de las tablas, para que estos no se vean encimados ni tan colapsados*/
+body {
+    background-color: var(--fondo-cuerpo);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px; /* Evita que el contenido toque los bordes del navegador */
+}
 
+/* Modelo de Caja: Estructura */
+header, main, footer {
+    max-width: 900px;
+    margin: 0 auto; /* Centra el contenido en pantallas grandes */
+    padding: 20px;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.5); /* Le da un fondo sutil a las secciones */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px; /* Bordes redondeados modernos */
+    cursor: pointer;
+    transition: transform 0.2s; /* Efecto al pasar el mouse */
+}
+
+section:hover {
+    transform: scale(1.01); /* Sutil efecto de elevación */
+}
+
+/*Tipografía */
+h1 {
+    font-family: 'Georgia', serif;
+    color: var(--color-principal);
+    font-size: 36px;
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/* Tablas */
 table {
     border-collapse: collapse;
-    width: 80%; 
-    margin: 20px auto; 
+    width: 100%; /* Ajuste responsivo al contenedor */
+    margin: 20px 0;
+    background-color: var(--blanco);
 }
 
 th, td {
+    padding: 12px;
+    border: 1px solid var(--color-principal);
     text-align: center;
-    border: 1px solid #1a4b8c; 
-    padding: 10px; 
 }
 
 th {
-    background-color: #ffffff;
+    background-color: var(--color-principal);
+    color: var(--blanco);
     font-weight: bold;
-    color: #1a4b8c; 
-}
-/*distincion pura de los encabezados en tablas*/
-
-th{
-    background-color: #ffffff;
-    font-weight: bold;
-}
-
-/*Encabezados*/
-
-h1 {
-    font-family: 'Georgia', serif; 
-    color: #1a4b8c; 
-    font-size: 36px;
-    text-align: center; 
-}
-
-/*Textos y parrafos*/
-
-p, dd {
-    text-align: justify; 
-    line-height: 1.6; 
-    font-size: 17px;
-}
-
-dt {
-    color: #1a4b8c;
-    font-weight: bold;
-    font-size: 18px;
 }
 
 .destacado {
-    border: 2px solid rgb(12, 73, 238);
+    border: 3px solid rgb(12, 73, 238);
     background-color: #f0f8ff;
-    padding: 10px;
     transition: all 0.3s ease;
 }
