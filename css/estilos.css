@@ -51,3 +51,10 @@ dt {
     font-weight: bold;
     font-size: 18px;
 }
+
+.destacado {
+    border: 2px solid rgb(12, 73, 238);
+    background-color: #f0f8ff;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
