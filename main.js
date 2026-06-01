@@ -1,26 +1,27 @@
 document.addEventListener('DOMContentLoaded', () => {
     
-    //logica del filtro
-    const inputBusqueda = document.getElementById('busqueda'); // Asegúrate que el id sea 'busqueda'
+    const inputBusqueda = document.getElementById('busqueda');
     
     if (inputBusqueda) {
+        // selector con ID 'cuerpoReparto'
         const filasReparto = document.querySelectorAll('#cuerpoReparto tr');
 
         inputBusqueda.addEventListener('input', (e) => {
             const termino = e.target.value.toLowerCase();
 
             filasReparto.forEach(fila => {
-                const nombreActor = fila.querySelector('td').textContent.toLowerCase();
-                if (nombreActor.includes(termino)) {
-                    fila.style.display = '';
+                // Buscar fila y actor(Actor + Personaje)
+                const textoFila = fila.textContent.toLowerCase();
+                
+                if (textoFila.includes(termino)) {
+                    fila.style.display = ''; // La muestra
                 } else {
-                    fila.style.display = 'none';
+                    fila.style.display = 'none'; // La oculta
                 }
             });
         });
     }
 
-    //lista de destacados
     const secciones = document.querySelectorAll('section');
     secciones.forEach(sec => {
         sec.addEventListener('click', () => {
